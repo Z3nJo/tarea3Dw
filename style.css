@@ -1,0 +1,15 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+/*nav*/
+.navbar-custom{
+    background-color: #d29e0e;
+}
+/*contenido*/
+.row{
+    background-color: darkblue;
+    font-family: var(--bs-body-font-family);
+}
+/*footer*/
+/*modal*/

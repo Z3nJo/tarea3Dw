@@ -1,0 +1,37 @@
+body{
+    font-family: "Montserrat", sans-serif;
+}
+
+.card{
+    display: flex;
+    justify-self: center;
+    margin-bottom: 150px;
+    .card-header{
+        color: rgb(0, 0, 0);
+    }
+    .card-img-top{
+        width: 800px;
+        height: 500px;
+        display: flex;
+        position: relative;
+        left: 250px;               
+    }
+    .card-body{
+        font-size: 2vw;
+        color: gold;
+    }
+    .card-subtitle{
+        color: olivedrab;
+    }
+    .card-footer-title{
+        color: rgb(0, 0, 0);
+    }
+    .btn-primary{
+        display: flex;
+        margin-top: 10px;
+        justify-self: center;
+        background-color:rgb(35, 145, 254);
+        border: none;
+    }
+            
+}

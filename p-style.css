@@ -1,0 +1,64 @@
+body{
+    font-family: "Montserrat", sans-serif;
+}
+h1{
+    text-align: center;
+}
+
+.demo__box{
+    background: darkred;
+    color: rgb(239, 239, 239);
+    padding: 10px;
+    margin: 7px;
+    text-align: center;
+    font-weight: 350;
+}
+
+.col{
+    background-color: #f7de8b;
+    border: 3px solid rgb(122, 99, 0);
+    padding: 5px;
+    margin: 5px;
+}
+
+.p-img{
+    width: 250px;
+}
+
+.btn-custom {
+  background-color: #e67e22;  
+  border-color: #e67e22;
+  color: white;
+}
+
+.btn-custom:hover {
+  background-color: #ca6515;   
+  border-color: #ca6515;
+  color: white;
+}
+
+.col:first-child{
+    text-align: center;
+}
+
+.col:nth-child(2){
+    text-align: center;
+}
+
+.col:nth-child(3){
+    text-align: center;
+}
+
+.col:nth-child(4){
+    text-align: center;
+}
+
+.grid__demo-col{
+    background: rgb(20, 81, 20);
+    border: 3px solid rgb(199, 176, 76);
+    color: rgb(226, 226, 226);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    text-align: center;
+    margin: 5%
+}
